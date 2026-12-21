@@ -8,7 +8,7 @@ Evidence: [docs/EVIDENCE.md](docs/EVIDENCE.md) (claims **on this corpus** only)
 
 Maintainer site: [https://justrunme.com](https://justrunme.com)
 
-Case page: [justrunme.com/cases/gpu-admission-kueue](https://justrunme.com/cases/gpu-admission-kueue/)
+Case page: [justrunme.com/cases/gpu-admission-kueue](https://justrunme.com/cases/gpu-admission-kueue/) · Guide: [GPU admission on Kueue](https://justrunme.com/guides/gpu-admission-on-kueue/) · Lab: [Kueue GPU YAML lab](https://justrunme.com/labs/kueue-gpu-yaml/)
 
 ## What
 
